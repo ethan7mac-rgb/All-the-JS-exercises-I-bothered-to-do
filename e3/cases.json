@@ -1,0 +1,76 @@
+{
+    "testCases": [
+        {
+            "sides": [-3, 3, 3],
+            "expected": "Not A Triangle"
+        },
+        {
+            "sides": [3, -3, 3],
+            "expected": "Not A Triangle"
+        },
+        {
+            "sides": [3, 3, -3],
+            "expected": "Not A Triangle"
+        },
+        {
+            "sides": [0, 1, 1],
+            "expected": "Not A Triangle"
+        },
+        {
+            "sides": [0, 0, 0],
+            "expected": "Not A Triangle"
+        },
+        {
+            "sides": [3, 4, 7],
+            "expected": "Not A Triangle"
+        },
+        {
+            "sides": [3, 7, 4],
+            "expected": "Not A Triangle"
+        },
+        {
+            "sides": [7, 3, 4],
+            "expected": "Not A Triangle"
+        },
+        {
+            "sides": [3, 4, 8],
+            "expected": "Not A Triangle"
+        },
+        {
+            "sides": [3, 8, 4],
+            "expected": "Not A Triangle"
+        },
+        {
+            "sides": [8, 3, 4],
+            "expected": "Not A Triangle"
+        },
+        {
+            "sides": [1, 1, 1],
+            "expected": "Equilateral"
+        },
+        {
+            "sides": [2, 2, 3],
+            "expected": "Isosceles"
+        },
+        {
+            "sides": [2, 3, 2],
+            "expected": "Isosceles"
+        },
+        {
+            "sides": [3, 2, 2],
+            "expected": "Isosceles"
+        },
+        {
+            "sides": [2, 3, 4],
+            "expected": "Scalene"
+        },
+        {
+            "sides": [2, 4, 3],
+            "expected": "Scalene"
+        },
+        {
+            "sides": [3, 4, 2],
+            "expected": "Scalene"
+        }
+    ]
+}
