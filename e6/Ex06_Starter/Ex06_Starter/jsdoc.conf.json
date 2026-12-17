@@ -1,0 +1,17 @@
+{
+    "source": {
+        "include": ["src"],
+        "includePattern": ".+\\.(mjs|js)(doc|x)?$"
+    },
+    "opts": {
+        "destination": "docs",
+        "recurse": true,
+        "encoding": "utf8"
+    },
+    "plugins": [],
+    "templates": {
+        "default": {
+            "outputSourceFiles": false
+        }
+    }
+}
