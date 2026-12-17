@@ -1,0 +1,42 @@
+
+GET http://localhost:8000/capitals
+
+### 
+
+GET http://localhost:8000/capitals/12151
+
+###
+
+DELETE http://localhost:8000/capitals
+
+###
+
+DELETE http://localhost:8000/capitals/99999
+
+
+###
+
+DELETE http://localhost:8000/capitals/12151
+
+###
+
+POST http://localhost:8000/capitals HTTP/1.1
+content-type: application/json
+
+{
+    "id": 77777,
+    "city": "Saint John",
+    "country": "Canada",
+    "population": 80000
+}
+
+###
+
+POST http://localhost:8000/capitals/77777 HTTP/1.1content-type: application/json
+
+{
+    "id": 77777,
+    "city": "Saint John",
+    "country": "Canada",
+    "population": 80000
+}

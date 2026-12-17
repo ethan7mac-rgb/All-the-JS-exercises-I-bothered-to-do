@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <title>World Capitals</title>
+        <link rel="stylesheet" href="gui.css" />
+        <script src="gui.js"></script>
+    </head>
+    <body>
+        <h1>World Capitals</h1>
+        <button id="addButton">Add</button>
+        <button id="updateButton">Update</button>
+        <button id="deleteButton">Delete</button>
+
+        <div id="inputPanel" class="hidden">
+            <div class="inputControl">
+                <div class="inputLabel">ID</div>
+                <input id="idInput" type="number" disabled />
+            </div>
+            <div class="inputControl">
+                <div class="inputLabel">City</div>
+                <input id="cityInput" />
+            </div>
+            <div class="inputControl">
+                <div class="inputLabel">Country</div>
+                <input id="countryInput" />
+            </div>
+            <div class="inputControl">
+                <div class="inputLabel">Population</div>
+                <input id="populationInput" type="number" />
+            </div>
+            <div id="buttonPanel">
+                <button id="doneButton">Done</button>
+                <button id="cancelButton">Cancel</button>
+            </div>
+        </div>
+        <div id="places"></div>
+    </body>
+</html>

@@ -1,0 +1,803 @@
+[
+    {
+        "description": "SAMPLE: even numbers in array [73, 24, 85, 16, 68, 91, 50]",
+        "points": 0,
+        "expected": [24, 16, 68, 50]
+    },
+    {
+        "description": "flights departing in the afternoon (1200 to 1800 inclusive)",
+        "points": 1,
+        "expected": [
+            {
+                "flightNumber": "QR213",
+                "dayOfWeek": "Tue",
+                "departureTime": 1750,
+                "destination": {
+                    "code": "ALG",
+                    "city": "Algiers",
+                    "country": "Algeria",
+                    "region": 2
+                },
+                "pilot": {
+                    "id": 10133,
+                    "lastName": "Sherwood",
+                    "firstName": "Joseph K."
+                },
+                "copilot": {
+                    "id": 10175,
+                    "lastName": "Litchfield",
+                    "firstName": "Thomas R."
+                },
+                "seats": 55
+            },
+            {
+                "flightNumber": "QR051",
+                "dayOfWeek": "Sun",
+                "departureTime": 1620,
+                "destination": {
+                    "code": "AMM",
+                    "city": "Amman",
+                    "country": "Jordan",
+                    "region": 2
+                },
+                "pilot": {
+                    "id": 10148,
+                    "lastName": "Tueller",
+                    "firstName": "Jack"
+                },
+                "copilot": {
+                    "id": 10116,
+                    "lastName": "Conn",
+                    "firstName": "Max W."
+                },
+                "seats": 119
+            },
+            {
+                "flightNumber": "QR176",
+                "dayOfWeek": "Mon",
+                "departureTime": 1355,
+                "destination": {
+                    "code": "ASM",
+                    "city": "Asmara",
+                    "country": "Eritrea",
+                    "region": 2
+                },
+                "pilot": {
+                    "id": 10151,
+                    "lastName": "Anacker",
+                    "firstName": "Wayne"
+                },
+                "copilot": {
+                    "id": 10188,
+                    "lastName": "Parsons",
+                    "firstName": "Carlo S."
+                },
+                "seats": 63
+            },
+            {
+                "flightNumber": "QR432",
+                "dayOfWeek": "Sun",
+                "departureTime": 1235,
+                "destination": {
+                    "code": "ATH",
+                    "city": "Athens",
+                    "country": "Greece",
+                    "region": 3
+                },
+                "pilot": {
+                    "id": 10113,
+                    "lastName": "McLaughlin",
+                    "firstName": "George",
+                    "nickName": "Mac"
+                },
+                "copilot": {
+                    "id": 10193,
+                    "lastName": "Engman",
+                    "firstName": "Jill W."
+                },
+                "seats": 248
+            },
+            {
+                "flightNumber": "QR574",
+                "dayOfWeek": "Sun",
+                "departureTime": 1310,
+                "destination": {
+                    "code": "BAH",
+                    "city": "Manama",
+                    "country": "Bahrain",
+                    "region": 1
+                },
+                "pilot": {
+                    "id": 10152,
+                    "lastName": "Arnold",
+                    "firstName": "Richard H."
+                },
+                "copilot": {
+                    "id": 10196,
+                    "lastName": "Tribken",
+                    "firstName": "Alice W."
+                },
+                "seats": 192
+            },
+            {
+                "flightNumber": "QR496",
+                "dayOfWeek": "Sun",
+                "departureTime": 1500,
+                "destination": {
+                    "code": "BAH",
+                    "city": "Manama",
+                    "country": "Bahrain",
+                    "region": 1
+                },
+                "pilot": {
+                    "id": 10120,
+                    "lastName": "Ray",
+                    "firstName": "Lisa E."
+                },
+                "copilot": {
+                    "id": 10149,
+                    "lastName": "Phelps",
+                    "firstName": "John F."
+                },
+                "seats": 71
+            },
+            {
+                "flightNumber": "QR342",
+                "dayOfWeek": "Sun",
+                "departureTime": 1700,
+                "destination": {
+                    "code": "BGW",
+                    "city": "Baghdad",
+                    "country": "Iraq",
+                    "region": 2
+                },
+                "pilot": {
+                    "id": 10176,
+                    "lastName": "Ferris",
+                    "firstName": "Susan M."
+                },
+                "seats": 124
+            },
+            {
+                "flightNumber": "QR724",
+                "dayOfWeek": "Sun",
+                "departureTime": 1735,
+                "destination": {
+                    "code": "BKK",
+                    "city": "Bangkok",
+                    "country": "Thailand",
+                    "region": 4
+                },
+                "pilot": {
+                    "id": 10159,
+                    "lastName": "Johnson",
+                    "firstName": "James K."
+                },
+                "copilot": {
+                    "id": 10136,
+                    "lastName": "McColpin",
+                    "firstName": "Carol W.",
+                    "nickName": "Red"
+                },
+                "seats": 237
+            },
+            {
+                "flightNumber": "QR197",
+                "dayOfWeek": "Sun",
+                "departureTime": 1520,
+                "destination": {
+                    "code": "CPH",
+                    "city": "Copenhagen",
+                    "country": "Denmark",
+                    "region": 4
+                },
+                "seats": 203
+            },
+            {
+                "flightNumber": "QR800",
+                "dayOfWeek": "Sun",
+                "departureTime": 1440,
+                "destination": {
+                    "code": "DAC",
+                    "city": "Dhaka",
+                    "country": "Bangladesh",
+                    "region": 3
+                },
+                "pilot": {
+                    "id": 10147,
+                    "lastName": "Gay",
+                    "firstName": "Raymond F."
+                },
+                "copilot": {
+                    "id": 10101,
+                    "lastName": "Welgoss",
+                    "firstName": "Theodore P."
+                },
+                "seats": 190
+            },
+            {
+                "flightNumber": "QR643",
+                "dayOfWeek": "Tue",
+                "departureTime": 1710,
+                "destination": {
+                    "code": "DEL",
+                    "city": "New Delhi",
+                    "country": "India",
+                    "region": 3
+                },
+                "seats": 50
+            },
+            {
+                "flightNumber": "QR686",
+                "dayOfWeek": "Sun",
+                "departureTime": 1710,
+                "destination": {
+                    "code": "EBB",
+                    "city": "Entebbe",
+                    "country": "Uganda",
+                    "region": 3
+                },
+                "pilot": {
+                    "id": 10217,
+                    "lastName": "Donnelly",
+                    "firstName": "Raymond T."
+                },
+                "copilot": {
+                    "id": 10184,
+                    "lastName": "Jones",
+                    "firstName": "James H."
+                },
+                "seats": 92
+            },
+            {
+                "flightNumber": "QR265",
+                "dayOfWeek": "Mon",
+                "departureTime": 1335,
+                "destination": {
+                    "code": "EVN",
+                    "city": "Yerevan",
+                    "country": "Armenia",
+                    "region": 3
+                },
+                "pilot": {
+                    "id": 10209,
+                    "lastName": "Selkrigg",
+                    "firstName": "Edward M."
+                },
+                "copilot": {
+                    "id": 10136,
+                    "lastName": "McColpin",
+                    "firstName": "Carol W.",
+                    "nickName": "Red"
+                },
+                "seats": 248
+            },
+            {
+                "flightNumber": "QR438",
+                "dayOfWeek": "Sun",
+                "departureTime": 1500,
+                "destination": {
+                    "code": "FCO",
+                    "city": "Rome",
+                    "country": "Italy",
+                    "region": 4
+                },
+                "pilot": {
+                    "id": 10162,
+                    "lastName": "Nystrom",
+                    "firstName": "Peter"
+                },
+                "copilot": {
+                    "id": 10178,
+                    "lastName": "Hood",
+                    "firstName": "Charles M."
+                },
+                "seats": 75
+            },
+            {
+                "flightNumber": "QR505",
+                "dayOfWeek": "Tue",
+                "departureTime": 1710,
+                "destination": {
+                    "code": "GYD",
+                    "city": "Baku",
+                    "country": "Azerbaijan",
+                    "region": 3
+                },
+                "pilot": {
+                    "id": 10204,
+                    "lastName": "Gillespie",
+                    "firstName": "Francis T."
+                },
+                "copilot": {
+                    "id": 10223,
+                    "lastName": "Donohoe",
+                    "firstName": "William W."
+                },
+                "seats": 82
+            },
+            {
+                "flightNumber": "QR899",
+                "dayOfWeek": "Sun",
+                "departureTime": 1530,
+                "destination": {
+                    "code": "JFK",
+                    "city": "New York",
+                    "country": "United States of America",
+                    "region": 5
+                },
+                "pilot": {
+                    "id": 10150,
+                    "lastName": "Long",
+                    "firstName": "Elton B."
+                },
+                "seats": 159
+            },
+            {
+                "flightNumber": "QR948",
+                "dayOfWeek": "Sun",
+                "departureTime": 1325,
+                "destination": {
+                    "code": "MCT",
+                    "city": "Muscat",
+                    "country": "Oman",
+                    "region": 1
+                },
+                "pilot": {
+                    "id": 10112,
+                    "lastName": "Gay",
+                    "firstName": "Frank"
+                },
+                "copilot": {
+                    "id": 10101,
+                    "lastName": "Welgoss",
+                    "firstName": "Theodore P."
+                },
+                "seats": 171
+            },
+            {
+                "flightNumber": "QR465",
+                "dayOfWeek": "Sun",
+                "departureTime": 1740,
+                "destination": {
+                    "code": "PAR",
+                    "city": "Paris",
+                    "country": "France",
+                    "region": 4
+                },
+                "pilot": {
+                    "id": 10121,
+                    "lastName": "Stovall",
+                    "firstName": "George W."
+                },
+                "seats": 114
+            },
+            {
+                "flightNumber": "QR153",
+                "dayOfWeek": "Sun",
+                "departureTime": 1405,
+                "destination": {
+                    "code": "PEK",
+                    "city": "Beijing",
+                    "country": "China",
+                    "region": 4
+                },
+                "pilot": {
+                    "id": 10152,
+                    "lastName": "Arnold",
+                    "firstName": "Richard H."
+                },
+                "copilot": {
+                    "id": 10113,
+                    "lastName": "McLaughlin",
+                    "firstName": "George",
+                    "nickName": "Mac"
+                },
+                "seats": 210
+            },
+            {
+                "flightNumber": "QR895",
+                "dayOfWeek": "Sun",
+                "departureTime": 1615,
+                "destination": {
+                    "code": "SAH",
+                    "city": "Sanaa",
+                    "country": "Yemen",
+                    "region": 2
+                },
+                "seats": 75
+            },
+            {
+                "flightNumber": "QR282",
+                "dayOfWeek": "Sun",
+                "departureTime": 1615,
+                "destination": {
+                    "code": "THR",
+                    "city": "Tehran",
+                    "country": "Iran",
+                    "region": 1
+                },
+                "pilot": {
+                    "id": 10227,
+                    "lastName": "Ross",
+                    "firstName": "John C."
+                },
+                "seats": 137
+            },
+            {
+                "flightNumber": "QR767",
+                "dayOfWeek": "Sun",
+                "departureTime": 1430,
+                "destination": {
+                    "code": "VIE",
+                    "city": "Vienna",
+                    "country": "Austria",
+                    "region": 4
+                },
+                "pilot": {
+                    "id": 10193,
+                    "lastName": "Engman",
+                    "firstName": "Jill W."
+                },
+                "seats": 168
+            },
+            {
+                "flightNumber": "QR059",
+                "dayOfWeek": "Mon",
+                "departureTime": 1430,
+                "destination": {
+                    "code": "YUL",
+                    "city": "Montreal",
+                    "country": "Canada",
+                    "region": 5
+                },
+                "pilot": {
+                    "id": 10112,
+                    "lastName": "Gay",
+                    "firstName": "Frank"
+                },
+                "seats": 162
+            }
+        ]
+    },
+    {
+        "description": "flights going to China",
+        "points": 1,
+        "expected": [
+            {
+                "flightNumber": "QR126",
+                "dayOfWeek": "Sun",
+                "departureTime": 1145,
+                "destination": {
+                    "code": "HKG",
+                    "city": "Hong Kong",
+                    "country": "China",
+                    "region": 4
+                },
+                "pilot": {
+                    "id": 10131,
+                    "lastName": "Cormier",
+                    "firstName": "Ruth G.",
+                    "nickName": "Barq"
+                },
+                "seats": 76
+            },
+            {
+                "flightNumber": "QR153",
+                "dayOfWeek": "Sun",
+                "departureTime": 1405,
+                "destination": {
+                    "code": "PEK",
+                    "city": "Beijing",
+                    "country": "China",
+                    "region": 4
+                },
+                "pilot": {
+                    "id": 10152,
+                    "lastName": "Arnold",
+                    "firstName": "Richard H."
+                },
+                "copilot": {
+                    "id": 10113,
+                    "lastName": "McLaughlin",
+                    "firstName": "George",
+                    "nickName": "Mac"
+                },
+                "seats": 210
+            },
+            {
+                "flightNumber": "QR489",
+                "dayOfWeek": "Sun",
+                "departureTime": 1135,
+                "destination": {
+                    "code": "SHA",
+                    "city": "Shanghai",
+                    "country": "China",
+                    "region": 4
+                },
+                "seats": 78
+            }
+        ]
+    },
+    {
+        "description": "flights departing on a Tuesday with a pilot assigned",
+        "points": 1,
+        "expected": [
+            {
+                "flightNumber": "QR213",
+                "dayOfWeek": "Tue",
+                "departureTime": 1750,
+                "destination": {
+                    "code": "ALG",
+                    "city": "Algiers",
+                    "country": "Algeria",
+                    "region": 2
+                },
+                "pilot": {
+                    "id": 10133,
+                    "lastName": "Sherwood",
+                    "firstName": "Joseph K."
+                },
+                "copilot": {
+                    "id": 10175,
+                    "lastName": "Litchfield",
+                    "firstName": "Thomas R."
+                },
+                "seats": 55
+            },
+            {
+                "flightNumber": "QR053",
+                "dayOfWeek": "Tue",
+                "departureTime": 1045,
+                "destination": {
+                    "code": "CMB",
+                    "city": "Colombo",
+                    "country": "Sri Lanka",
+                    "region": 3
+                },
+                "pilot": {
+                    "id": 10208,
+                    "lastName": "Viccellio",
+                    "firstName": "Guiseppe"
+                },
+                "copilot": {
+                    "id": 10142,
+                    "lastName": "Vivian",
+                    "firstName": "Josephine H."
+                },
+                "seats": 110
+            },
+            {
+                "flightNumber": "QR505",
+                "dayOfWeek": "Tue",
+                "departureTime": 1710,
+                "destination": {
+                    "code": "GYD",
+                    "city": "Baku",
+                    "country": "Azerbaijan",
+                    "region": 3
+                },
+                "pilot": {
+                    "id": 10204,
+                    "lastName": "Gillespie",
+                    "firstName": "Francis T."
+                },
+                "copilot": {
+                    "id": 10223,
+                    "lastName": "Donohoe",
+                    "firstName": "William W."
+                },
+                "seats": 82
+            },
+            {
+                "flightNumber": "QR474",
+                "dayOfWeek": "Tue",
+                "departureTime": 220,
+                "destination": {
+                    "code": "ISB",
+                    "city": "Islamabad",
+                    "country": "Pakistan",
+                    "region": 3
+                },
+                "pilot": {
+                    "id": 10104,
+                    "lastName": "Shelton",
+                    "firstName": "Josephine",
+                    "nickName": "Jules"
+                },
+                "seats": 242
+            }
+        ]
+    },
+    {
+        "description": "departure times of all flights (will contain duplicates)",
+        "points": 1,
+        "expected": [
+            1010, 1750, 1620, 940, 1355, 1235, 1050, 845, 350, 1310, 1500, 25,
+            1000, 2330, 1700, 1000, 1735, 205, 445, 950, 2235, 715, 1045, 715,
+            1520, 1440, 920, 1710, 510, 1025, 420, 2030, 30, 1710, 1335, 1500,
+            440, 1710, 1145, 225, 2035, 220, 140, 1150, 1530, 1140, 135, 1830,
+            420, 910, 2245, 1905, 800, 2150, 1325, 930, 510, 40, 135, 205, 1740,
+            1405, 2105, 1110, 1615, 2220, 1135, 1145, 925, 2020, 1615, 2310,
+            2320, 1430, 815, 1430
+        ]
+    },
+    {
+        "description": "'flightNumber:dayOfWeek:destinationCode' for each flight",
+        "points": 1,
+        "expected": [
+            "QR644:Sun:ADD",
+            "QR213:Tue:ALG",
+            "QR051:Sun:AMM",
+            "QR043:Mon:AMS",
+            "QR176:Mon:ASM",
+            "QR432:Sun:ATH",
+            "QR300:Sun:AUH",
+            "QR808:Sun:AUH",
+            "QR984:Sun:BAH",
+            "QR574:Sun:BAH",
+            "QR496:Sun:BAH",
+            "QR647:Sun:BAH",
+            "QR164:Sun:BAH",
+            "QR544:Sun:BEY",
+            "QR342:Sun:BGW",
+            "QR011:Sun:BKK",
+            "QR724:Sun:BKK",
+            "QR662:Sun:BOM",
+            "QR175:Sun:BUD",
+            "QR736:Sun:CAI",
+            "QR294:Sun:CEB",
+            "QR847:Sun:CGK",
+            "QR053:Tue:CMB",
+            "QR731:Sun:CMN",
+            "QR197:Sun:CPH",
+            "QR800:Sun:DAC",
+            "QR348:Sun:DAM",
+            "QR643:Tue:DEL",
+            "QR372:Mon:DIJ",
+            "QR510:Sun:DME",
+            "QR699:Sun:DXB",
+            "QR022:Sun:DXB",
+            "QR221:Sun:DXB",
+            "QR686:Sun:EBB",
+            "QR265:Mon:EVN",
+            "QR438:Sun:FCO",
+            "QR960:Sun:FRA",
+            "QR505:Tue:GYD",
+            "QR126:Sun:HKG",
+            "QR315:Sun:IAD",
+            "QR795:Sun:IAH",
+            "QR474:Tue:ISB",
+            "QR313:Sun:IST",
+            "QR842:Mon:JED",
+            "QR899:Sun:JFK",
+            "QR652:Mon:KBL",
+            "QR630:Sun:KRT",
+            "QR337:Sun:KTM",
+            "QR580:Sun:KUL",
+            "QR780:Sun:KWI",
+            "QR141:Sun:LON",
+            "QR793:Sun:LON",
+            "QR550:Sun:MAD",
+            "QR477:Sun:MCT",
+            "QR948:Sun:MCT",
+            "QR844:Sun:MEL",
+            "QR461:Sun:MGQ",
+            "QR086:Sun:MNL",
+            "QR242:Sun:NBO",
+            "QR621:Sun:NRT",
+            "QR465:Sun:PAR",
+            "QR153:Sun:PEK",
+            "QR649:Sun:PRG",
+            "QR277:Sun:RUH",
+            "QR895:Sun:SAH",
+            "QR443:Sun:SGN",
+            "QR489:Sun:SHA",
+            "QR088:Sun:SIN",
+            "QR597:Sun:SOF",
+            "QR685:Mon:SYD",
+            "QR282:Sun:THR",
+            "QR114:Sun:TIP",
+            "QR902:Sun:TUN",
+            "QR767:Sun:VIE",
+            "QR193:Mon:WAW",
+            "QR059:Mon:YUL"
+        ]
+    },
+    {
+        "description": "the total number of seats on all the flights",
+        "points": 1,
+        "expected": 11242
+    },
+    {
+        "description": "unique departure times",
+        "points": 2,
+        "expected": [
+            1010, 1750, 1620, 940, 1355, 1235, 1050, 845, 350, 1310, 1500, 25,
+            1000, 2330, 1700, 1735, 205, 445, 950, 2235, 715, 1045, 1520, 1440,
+            920, 1710, 510, 1025, 420, 2030, 30, 1335, 440, 1145, 225, 2035,
+            220, 140, 1150, 1530, 1140, 135, 1830, 910, 2245, 1905, 800, 2150,
+            1325, 930, 40, 1740, 1405, 2105, 1110, 1615, 2220, 1135, 925, 2020,
+            2310, 2320, 1430, 815
+        ]
+    },
+    {
+        "description": "'firstName lastName' of the pilot for each flight with a pilot",
+        "points": 2,
+        "expected": [
+            "Joseph K. Sherwood",
+            "Jack Tueller",
+            "Francis T. Gillespie",
+            "Wayne Anacker",
+            "George McLaughlin",
+            "Richard H. Arnold",
+            "Lisa E. Ray",
+            "Joseph K. Sherwood",
+            "Susan M. Ferris",
+            "Leo Westerinen",
+            "James K. Johnson",
+            "Irene Wilson",
+            "Carlo S. Parsons",
+            "Charles Clonts",
+            "Lloyd J. Geist",
+            "Guiseppe Viccellio",
+            "Raymond F. Gay",
+            "Martina Tullis",
+            "George C. Hughes",
+            "Walter Williams",
+            "William W. Donohoe",
+            "Betty C. Moon",
+            "Raymond T. Donnelly",
+            "Edward M. Selkrigg",
+            "Peter Nystrom",
+            "Francis T. Gillespie",
+            "Ruth G. Cormier",
+            "Lewis E. Eldredge",
+            "Martina Adams",
+            "Josephine Shelton",
+            "Mary J. P. Kovats",
+            "Elton B. Long",
+            "John M. Porter",
+            "Martina Tullis",
+            "Richard H. Arnold",
+            "Andrea Nichols",
+            "William M. Kerr",
+            "Theresa F. Bealle",
+            "Giles C. Wright",
+            "Francis T. Gillespie",
+            "Frank Gay",
+            "Howard A. Miller",
+            "George McLaughlin",
+            "George W. Stovall",
+            "Richard H. Arnold",
+            "Jill W. Engman",
+            "Robert Colwell",
+            "Walter Williams",
+            "William W. Donohoe",
+            "John C. Ross",
+            "Carlo S. Parsons",
+            "Jill W. Engman",
+            "George W. Stovall",
+            "Frank Gay"
+        ]
+    },
+    {
+        "description": "the total number of seats on flights going to China",
+        "points": 2,
+        "expected": 364
+    },
+    {
+        "description": "unique list of pilot nicknames",
+        "points": 3,
+        "expected": [
+            "Mac",
+            "Walio",
+            "Doc",
+            "Barq",
+            "Jules",
+            "Speedy",
+            "Granny",
+            "Count"
+        ]
+    }
+]

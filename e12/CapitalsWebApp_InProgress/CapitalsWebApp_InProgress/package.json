@@ -1,0 +1,14 @@
+{
+  "name": "capitalswebapp",
+  "version": "1.0.0",
+  "description": "",
+  "author": "smonk",
+  "type": "commonjs",
+  "main": "server.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "mongodb": "^7.8.0"
+  }
+}
